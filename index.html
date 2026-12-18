@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>YS LIBRARY | Digital Library</title>
+
+    <meta name="description" content="YS Library - Your Gateway To Knowledge">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        
+
+
+
+
+<div class="logo">
+    <span class="logo-ys"> Y S </span><span class="logo-dot"></span>
+</div>
+
+
+        <div class="header-text">
+            DIGITAL LIBRARY
+        </div>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="container">
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+
+            <h1>YS LIBRARY</h1>
+
+            <p>KNOWLEDGE IS POWER</p>
+
+            <span>Your Gateway To Knowledge</span>
+
+        </section>
+
+
+        <!-- SUBJECTS SECTION -->
+        <section class="subjects">
+
+            <div class="subject-card">
+
+                <div class="subject-icon">ع</div>
+
+                <h2>اللغة العربية</h2>
+
+                <span>ARABIC</span>
+
+            </div>
+
+
+            <div class="subject-card">
+
+                <div class="subject-icon">EN</div>
+
+                <h2>اللغة الإنجليزية</h2>
+
+                <span>ENGLISH</span>
+
+            </div>
+
+
+            <div class="subject-card">
+
+                <div class="subject-icon">&lt;/&gt;</div>
+
+                <h2>البرمجة</h2>
+
+                <span>PROGRAMMING</span>
+
+            </div>
+
+
+            <div class="subject-card">
+
+                <div class="subject-icon">✦</div>
+
+                <h2>التاريخ</h2>
+
+                <span>HISTORY</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- GOOGLE DRIVE SECTION -->
+        <section class="drive-access">
+
+            <h2>YOUR DIGITAL LIBRARY</h2>
+
+            <p>
+                جميع مصادرنا التعليمية في مكان واحد.
+                ابدأ رحلتك المعرفية الآن.
+            </p>
+
+            <button
+                id="openLibrary"
+                type="button">
+
+                OPEN LIBRARY ↗
+
+            </button>
+
+            <p id="message" aria-live="polite"></p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div>YS LIBRARY © 2026</div>
+
+        <p>ALL RIGHTS RESERVED</p>
+
+    </footer>
+
+
+    <!-- GOOGLE DRIVE LINK + JAVASCRIPT -->
+    <script>
+
+        const driveLink =
+        "https://drive.google.com/drive/folders/1qh7Qlzm86Yw5rs3yu98NanKLiz4Mryco";
+
+        const openButton =
+        document.getElementById("openLibrary");
+
+        const message =
+        document.getElementById("message");
+
+        openButton.addEventListener("click", function () {
+
+            message.textContent = "جاري فتح المكتبة...";
+
+            message.style.color = "#D4AF37";
+
+            window.open(
+                driveLink,
+                "_blank",
+                "noopener,noreferrer"
+            );
+
+        });
+
+    </script>
+
+</body>
+
+</html>
